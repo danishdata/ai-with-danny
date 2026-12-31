@@ -1,0 +1,220 @@
+{
+  "id": "toi-1",
+  "date": "2026-12-31",
+  "title": "Do Photos Stay With the Right Requests?",
+  "summary": "Dropping request IDs made a photo-order test fail all 616 picture-only cases, while keeping them passed all 1,232.",
+  "category": "Chat AI",
+  "industry": "Software",
+  "technology": "Chat AI",
+  "keywords": "Tool Image Order | does dropping request IDs make a photo-order test fail at least 10 points more often | Yuhang Zang | tool-image-order | parallel tool calls | pictures out of order | request ID | arrival order | reference | drop-id | test suite | attachments mixed up",
+  "page": {
+    "concept": {
+      "h": "What is a tool result that arrives out of order?",
+      "p": "A chat assistant can ask for several pictures at once, and they may come back in a different order than it asked. A request ID is a short code that ties each picture to the request that asked for it. Without it, a picture can end up under the wrong request.",
+      "cap": "Conceptual illustration: three pictures requested in one order, returned in another, and matched back by their IDs."
+    },
+    "eyebrow": "Chat AI / Independent evaluation",
+    "q": "Does dropping request IDs make a photo-order test fail at least 10 points more often than keeping them?",
+    "stats": [
+      [
+        "1,232",
+        "Order mixes of 2, 3 and 4 pictures, tested"
+      ],
+      [
+        "1,232",
+        "Passed with request IDs kept",
+        1
+      ],
+      [
+        "616",
+        "Passed with request IDs dropped"
+      ]
+    ],
+    "statNote": "*We ran a free test suite on all 1,232 ways that 2, 3 or 4 pictures can come back. One setting matches pictures to requests by ID; the other drops the IDs and uses the order of arrival. No AI model was used.",
+    "why": {
+      "p": "An assistant that mixes up attachments can describe the wrong photo, and nobody notices because the answer sounds sure. A test that runs on any computer in seconds could catch this before people rely on a setup.",
+      "uses": [
+        [
+          "case",
+          "Claims handlers",
+          "Trust that each photo is described under its own request."
+        ],
+        [
+          "code",
+          "Developers",
+          "Catch a photo mix-up before a release."
+        ],
+        [
+          "chart",
+          "Quality leads",
+          "Re-run the same checks after every change."
+        ]
+      ]
+    },
+    "claim": {
+      "h": "Does the suite tell the two settings apart?",
+      "p": "Yuhang Zang published Tool Image Order on 25 December 2026 (version 0.1.0) as a free test suite with a dataset. It checks whether pictures stay with their requests when results come back in a different order. The makers list the same two settings as controls: one keeps request IDs, one drops them.",
+      "rep": [
+        [
+          "Makers: picture-only groups without a collision, IDs kept (of 32)",
+          "32",
+          1
+        ],
+        [
+          "Makers: picture-only groups without a collision, IDs dropped (of 32)",
+          "0"
+        ]
+      ]
+    },
+    "facts": [
+      [
+        "AI model used",
+        "None. The suite works without an AI model"
+      ],
+      [
+        "Test size",
+        "1,232 order mixes: 616 picture-only and 616 with a filename"
+      ],
+      [
+        "Compared with",
+        "The same cases with request IDs dropped (the order of arrival is used)"
+      ],
+      [
+        "What we measured",
+        "Cases passed, and picture-only groups without a collision"
+      ]
+    ],
+    "flow": {
+      "top": "1,232 order mixes",
+      "arms": [
+        "IDs kept: match by request ID",
+        "IDs dropped: use arrival order"
+      ],
+      "end": "Count the cases passed"
+    },
+    "chart": {
+      "title": "Cases passed (out of 1,232)",
+      "note": "Higher is better",
+      "max": 1232,
+      "suf": "",
+      "bars": [
+        [
+          "IDs kept",
+          1232
+        ],
+        [
+          "IDs dropped",
+          616
+        ]
+      ]
+    },
+    "split": {
+      "title": "Where the gap is",
+      "groups": [
+        {
+          "name": "Picture only: cases passed (616 cases, 2, 3 and 4 pictures)",
+          "max": 100,
+          "suf": "%",
+          "items": [
+            [
+              "IDs kept",
+              100
+            ],
+            [
+              "IDs dropped",
+              0
+            ]
+          ]
+        },
+        {
+          "name": "With the filename written next to the picture: cases passed (616 cases)",
+          "max": 100,
+          "suf": "%",
+          "items": [
+            [
+              "IDs kept",
+              100
+            ],
+            [
+              "IDs dropped",
+              100
+            ]
+          ]
+        },
+        {
+          "name": "Picture-only groups without a collision (of 32)",
+          "max": 100,
+          "suf": "%",
+          "items": [
+            [
+              "IDs kept",
+              100
+            ],
+            [
+              "IDs dropped",
+              0
+            ]
+          ]
+        },
+        {
+          "name": "Cases handled per second, day to day",
+          "max": 40000,
+          "items": [
+            [
+              "IDs kept",
+              24409
+            ],
+            [
+              "IDs dropped",
+              31333
+            ]
+          ]
+        }
+      ]
+    },
+    "learn": [
+      [
+        "1,232 vs 616",
+        "Dropping IDs failed every picture-only case",
+        "IDs dropped passed 0 of 616 picture-only cases, and IDs kept passed all 616. The gap is 100 points in each of the 3 picture-only groups, far above the 10 our rule asked for."
+      ],
+      [
+        "100% vs 100%",
+        "A filename hides the problem",
+        "With the filename written next to the picture, IDs dropped passed all 616 cases. A test with filenames would miss the mix-up.",
+        1
+      ]
+    ],
+    "compare": {
+      "cols": [
+        "IDs kept",
+        "IDs dropped"
+      ],
+      "rows": [
+        [
+          "Makers: picture-only groups without a collision (of 32)",
+          "32",
+          "0"
+        ],
+        [
+          "Our test: picture-only groups without a collision (of 32)",
+          "100%",
+          "0%"
+        ]
+      ]
+    },
+    "verdict": {
+      "h": "Yes: the suite tells the two settings apart.",
+      "found": [
+        "IDs kept passed 1,232 of 1,232 cases and IDs dropped passed 616, because it failed all 616 picture-only cases. The gap is 100 points in every picture-only group and 0 in every with-filename group. Our rule asked for at least 10 points in at least one group, so it was met.",
+        "The makers' page lists the same result for the same two settings: 32 of 32 picture-only groups without a collision for IDs kept and 0 of 32 for IDs dropped. We got 100% and 0%. We ran the same suite on the same 1,232 cases, so this repeats their control run. We did not check their numbers independently."
+      ],
+      "limits": [
+        "The test is small in kind: four colour squares and two stand-in settings that come with the suite, both built to behave in one fixed way. The clear result was by design.",
+        "We ran no AI model, no real server and no real photos, so this can't say whether a real assistant mixes up photos. It only shows the suite can tell a setting that keeps IDs from one that drops them.",
+        "The 1,232 cases are all the possible mixes of 2, 3 and 4 pictures, not a sample, and 1,152 of them have four pictures.",
+        "Times were measured on a cloud machine, one case at a time, and will differ elsewhere. A typical case took 0.031 ms with IDs kept and 0.023 ms with IDs dropped, and none of the 1,232 cases failed to run."
+      ]
+    }
+  }
+}

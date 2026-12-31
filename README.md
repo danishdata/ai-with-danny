@@ -6,7 +6,9 @@ Hands-on experiments that put new AI claims to the test, by Danish Haroon.
 
 ## Experiments
 
-The first experiments are being reviewed.
+| Experiment | Question | Result |
+|---|---|---|
+| [toi-1](experiments/toi-1) | Do photos stay with the right requests? | Dropping request IDs failed all 616 picture-only cases; keeping them passed all 1,232. |
 
 ## Running an experiment
 

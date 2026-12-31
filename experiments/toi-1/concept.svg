@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" font-family="Inter, sans-serif">
+<rect x="20" y="30" width="150" height="120" rx="8" fill="#fff" stroke="#A7B0C0" stroke-width="1.5"/>
+<rect x="34" y="44" width="30" height="30" rx="4" fill="none" stroke="#33476A" stroke-width="2"/><text x="49" y="64" font-size="14" fill="#0B1530" text-anchor="middle">1</text>
+<rect x="70" y="44" width="30" height="30" rx="4" fill="none" stroke="#33476A" stroke-width="2"/><text x="85" y="64" font-size="14" fill="#0B1530" text-anchor="middle">2</text>
+<rect x="106" y="44" width="30" height="30" rx="4" fill="none" stroke="#33476A" stroke-width="2"/><text x="121" y="64" font-size="14" fill="#0B1530" text-anchor="middle">3</text>
+<text x="95" y="100" font-size="13" fill="#52617D" text-anchor="middle">three requests</text>
+<text x="95" y="125" font-size="13" fill="#52617D" text-anchor="middle">each with an ID</text>
+<text x="95" y="178" font-size="13" fill="#52617D" text-anchor="middle">asked in order</text>
+<path d="M176 90H252" stroke="#8A6A1F" stroke-width="1.5" stroke-dasharray="4 4"/><path d="M245 84l7 6-7 6" fill="none" stroke="#8A6A1F" stroke-width="1.5"/>
+<rect x="258" y="30" width="150" height="120" rx="8" fill="#fff" stroke="#A7B0C0" stroke-width="1.5"/>
+<rect x="272" y="44" width="30" height="30" rx="4" fill="none" stroke="#33476A" stroke-width="2"/><text x="287" y="64" font-size="14" fill="#0B1530" text-anchor="middle">3</text>
+<rect x="308" y="44" width="30" height="30" rx="4" fill="none" stroke="#33476A" stroke-width="2"/><text x="323" y="64" font-size="14" fill="#0B1530" text-anchor="middle">1</text>
+<rect x="344" y="44" width="30" height="30" rx="4" fill="none" stroke="#33476A" stroke-width="2"/><text x="359" y="64" font-size="14" fill="#0B1530" text-anchor="middle">2</text>
+<text x="333" y="100" font-size="13" fill="#52617D" text-anchor="middle">pictures come back</text>
+<text x="333" y="125" font-size="13" fill="#52617D" text-anchor="middle">in another order</text>
+<text x="333" y="178" font-size="13" fill="#52617D" text-anchor="middle">arrival order</text>
+<path d="M414 90H490" stroke="#8A6A1F" stroke-width="1.5" stroke-dasharray="4 4"/><path d="M483 84l7 6-7 6" fill="none" stroke="#8A6A1F" stroke-width="1.5"/>
+<rect x="496" y="30" width="90" height="120" rx="8" fill="#fff" stroke="#D4B46A" stroke-width="2"/>
+<rect x="506" y="44" width="22" height="22" rx="3" fill="none" stroke="#33476A" stroke-width="2"/><text x="517" y="60" font-size="12" fill="#0B1530" text-anchor="middle">1</text>
+<rect x="534" y="44" width="22" height="22" rx="3" fill="none" stroke="#33476A" stroke-width="2"/><text x="545" y="60" font-size="12" fill="#0B1530" text-anchor="middle">2</text>
+<rect x="562" y="44" width="16" height="22" rx="3" fill="none" stroke="#33476A" stroke-width="2"/><text x="570" y="60" font-size="12" fill="#0B1530" text-anchor="middle">3</text>
+<text x="541" y="100" font-size="13" fill="#52617D" text-anchor="middle">matched</text>
+<text x="541" y="125" font-size="13" fill="#52617D" text-anchor="middle">by ID</text>
+<text x="541" y="178" font-size="13" fill="#52617D" text-anchor="middle">back in place</text>
+</svg>
