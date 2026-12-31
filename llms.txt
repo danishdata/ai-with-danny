@@ -1,0 +1,9 @@
+# AI with Danny
+
+> Hands-on experiments that put new AI claims to the test, by Danish Haroon.
+
+Website: https://aiwithdanny.net
+Code, data and results: https://github.com/danishdata/ai-with-danny
+
+## Experiments
+
