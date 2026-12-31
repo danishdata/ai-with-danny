@@ -7,4 +7,3 @@ Code, data and results: https://github.com/danishdata/ai-with-danny
 
 ## Experiments
 
-- [Do Photos Stay With the Right Requests?](https://github.com/danishdata/ai-with-danny/tree/main/experiments/toi-1): Does dropping request IDs make a photo-order test fail at least 10 points more often than keeping them? Result: Yes: the suite tells the two settings apart. (2026-12-31, Chat AI, Software)
